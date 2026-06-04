@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hiiii<33</title>
+<style>
+body{
+    background-color:#ffd6eb;
+    background-image:
+        radial-gradient(white 2px, transparent 2px);
+    background-size:30px 30px;
+    font-family:Verdana,sans-serif;
+    color:#ff4f9d;
+    text-align:center;
+}
+
+.container{
+    width:700px;
+    margin:50px auto;
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 0 15px rgba(0,0,0,0.15);
+}
+
+h1{
+    color:#ff70b5;
+}
+
+.divider{
+    font-size:24px;
+    margin:15px 0;
+}
+
+a{
+    color:#ff70b5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>♡ Welcome to my website ♡</h1>
+
+    <div class="divider">
+        ☆ ☆ ☆ ☆ ☆
+    </div>
+
+    <img src="https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUybmY2bzc5cWZ0ODh1dXR2MmZ1NmFsYTA2bHNvdzlpdTIzd3NtanVnZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/XrFVBWb1jj0iVRmDpC/giphy.gif “width="250">
+
+    <div class="divider">
+        ♡ ♡ ♡ ♡ ♡
+    </div>
+
+    <p>
+        I’m gonna eat you<33
+    </p>
+</div>
+
+</body>
+</html>
